@@ -1,0 +1,34 @@
+{
+  "appTitle": "Ôn Tập Tiếng Anh Lớp 11 - HK1",
+  "subtitle": "Luyện tập theo Unit, trộn đề tổng hợp và ôn lại câu sai",
+  "units": [
+    {
+      "id": "unit1",
+      "title": "Unit 1: A Long and Healthy Life",
+      "description": "Phát âm, trọng âm, từ vựng/ngữ pháp và sắp xếp câu.",
+      "sourceType": "json",
+      "sourceUrl": "./data/unit1.json"
+    },
+    {
+      "id": "unit3",
+      "title": "Unit 3: Cities of the Future (Smart City)",
+      "description": "Phát âm, trọng âm, từ vựng Smart City và động từ nối / trạng thái.",
+      "sourceType": "json",
+      "sourceUrl": "./data/unit3.json"
+    },
+    {
+      "id": "unit4",
+      "title": "Unit 4: ASEAN and Viet Nam",
+      "description": "Phát âm, trọng âm, từ vựng ASEAN và danh động từ (Gerunds).",
+      "sourceType": "json",
+      "sourceUrl": "./data/unit4.json"
+    },
+    {
+      "id": "unit5",
+      "title": "Unit 5: Global Warming",
+      "description": "Phát âm, trọng âm, từ vựng môi trường, mệnh đề phân từ và sắp xếp đoạn văn.",
+      "sourceType": "json",
+      "sourceUrl": "./data/unit5.json"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập Tiếng Anh Lớp 11</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brandHomeBtn" role="button" tabindex="0">
+        <span class="brand-badge">EN11</span>
+        <div>
+          <h1 id="appTitle">Ôn Tập Tiếng Anh Lớp 11</h1>
+          <p id="appSubtitle">Đang tải dữ liệu...</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="btnBackHome" class="btn btn-ghost hidden" type="button">← Trang chủ</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div id="statusBanner" class="banner hidden" role="alert"></div>
+
+    <!-- MÀN HÌNH TRANG CHỦ -->
+    <section id="homeView" class="view">
+      <div class="card settings-card">
+        <div class="card-header">
+          <h2>Thiết lập chế độ làm bài</h2>
+        </div>
+        <div class="settings-grid">
+          <div class="setting-group">
+            <label class="setting-label">Chế độ</label>
+            <div class="segmented" role="radiogroup" aria-label="Chế độ làm bài">
+              <button type="button" class="seg-btn active" id="modePracticeBtn">
+                Luyện tập (Xem đáp án ngay)
+              </button>
+              <button type="button" class="seg-btn" id="modeExamBtn">
+                Thi thử (Nộp bài mới chấm)
+              </button>
+            </div>
+          </div>
+          <div class="setting-group toggles">
+            <label class="toggle-item">
+              <input type="checkbox" id="chkShuffleQuestions" checked />
+              <span>Xáo trộn thứ tự câu hỏi</span>
+            </label>
+            <label class="toggle-item">
+              <input type="checkbox" id="chkShuffleOptions" checked />
+              <span>Xáo trộn đáp án A, B, C, D</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="quick-grid">
+        <div class="card quick-card">
+          <h3>Trộn đề tổng hợp</h3>
+          <p>Lấy ngẫu nhiên câu hỏi từ tất cả các Unit hiện có để ôn tập tổng quát.</p>
+          <div class="mix-controls">
+            <select id="mixCountSelect" aria-label="Số lượng câu hỏi trộn">
+              <option value="20">20 câu</option>
+              <option value="30" selected>30 câu</option>
+              <option value="50">50 câu</option>
+              <option value="all">Tất cả câu hỏi</option>
+            </select>
+            <button id="btnStartMix" class="btn btn-primary" type="button">Bắt đầu trộn đề</button>
+          </div>
+        </div>
+
+        <div class="card quick-card">
+          <h3>Ôn lại câu làm sai</h3>
+          <p id="wrongCountText">Chưa có câu sai nào được lưu trên máy này.</p>
+          <div class="mix-controls">
+            <button id="btnStartWrong" class="btn btn-warning" type="button" disabled>Làm lại câu sai</button>
+            <button id="btnClearWrong" class="btn btn-ghost" type="button" disabled>Xóa danh sách</button>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title">Chọn chủ đề (Unit)</h2>
+      <div id="unitGrid" class="unit-grid"></div>
+    </section>
+
+    <!-- MÀN HÌNH LÀM BÀI -->
+    <section id="quizView" class="view hidden">
+      <div class="quiz-header card">
+        <div class="quiz-meta">
+          <span id="quizTitle" class="quiz-title"></span>
+          <span id="quizModeBadge" class="badge"></span>
+        </div>
+        <div class="quiz-stats">
+          <span id="quizProgressText">Câu 1 / 20</span>
+          <span id="quizTimer" class="timer">00:00</span>
+        </div>
+        <div class="progress-track">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+      </div>
+
+      <div class="quiz-layout">
+        <div class="card question-card">
+          <div class="question-top">
+            <span id="questionTypeTag" class="type-tag">Trắc nghiệm</span>
+            <span id="questionUnitTag" class="unit-tag"></span>
+          </div>
+          <div id="questionText" class="question-text"></div>
+          <div id="sentencesBox" class="sentences-box hidden"></div>
+          <div id="optionsList" class="options-list"></div>
+
+          <div id="explanationBox" class="explanation-box hidden">
+            <strong>Giải thích:</strong> <span id="explanationText"></span>
+          </div>
+
+          <div class="question-nav-buttons">
+            <button id="btnPrev" class="btn btn-secondary" type="button">← Câu trước</button>
+            <div class="nav-right">
+              <button id="btnNext" class="btn btn-primary" type="button">Câu tiếp →</button>
+              <button id="btnSubmitQuiz" class="btn btn-success hidden" type="button">Nộp bài</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card navigator-card">
+          <div class="nav-card-header">
+            <h3>Danh sách câu hỏi</h3>
+            <button id="btnFinishEarly" class="btn btn-sm btn-outline" type="button">Kết thúc &amp; Chấm</button>
+          </div>
+          <div id="questionNavigator" class="navigator-grid"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MÀN HÌNH KẾT QUẢ -->
+    <section id="resultView" class="view hidden">
+      <div class="card result-summary">
+        <h2 id="resultHeading">Kết quả bài làm</h2>
+        <div class="score-circle">
+          <span id="resultScore">0/0</span>
+          <small id="resultPercent">0%</small>
+        </div>
+        <p id="resultMeta" class="result-meta"></p>
+        <div class="result-actions">
+          <button id="btnCopyResult" class="btn btn-primary" type="button">Copy báo cáo gửi thầy/cô</button>
+          <button id="btnRetryWrongFromResult" class="btn btn-warning hidden" type="button">Làm lại các câu sai</button>
+          <button id="btnRetrySame" class="btn btn-secondary" type="button">Làm lại bài này</button>
+          <button id="btnResultHome" class="btn btn-ghost" type="button">Về trang chủ</button>
+        </div>
+        <p id="copyFeedback" class="copy-feedback hidden"></p>
+      </div>
+
+      <div class="review-header">
+        <h3>Xem lại chi tiết</h3>
+        <div class="filter-pills">
+          <button type="button" class="pill active" id="filterAllBtn">Tất cả</button>
+          <button type="button" class="pill" id="filterWrongBtn">Chỉ câu sai / chưa làm</button>
+        </div>
+      </div>
+      <div id="reviewList" class="review-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Hệ thống ôn tập Tiếng Anh 11 · Dữ liệu tách rời JSON/CSV</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

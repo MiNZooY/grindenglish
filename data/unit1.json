@@ -1,0 +1,92 @@
+{
+  "id": "unit1",
+  "title": "Unit 1: A Long and Healthy Life",
+  "questions": [
+    {
+      "id": "u1_q1",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["h<u>ea</u>lth", "br<u>ea</u>k", "w<u>ea</u>lth", "br<u>ea</u>d"],
+      "answer": 1,
+      "explanation": "\"ea\" trong \"break\" phát âm là /eɪ/, các từ còn lại (health, wealth, bread) phát âm là /e/."
+    },
+    {
+      "id": "u1_q2",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["<u>f</u>itness", "<u>f</u>ruit", "o<u>f</u>", "<u>f</u>ood"],
+      "answer": 2,
+      "explanation": "Chữ \"f\" trong \"of\" phát âm là /v/, các từ còn lại phát âm là /f/."
+    },
+    {
+      "id": "u1_q3",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["vitamin", "exercise", "nutrient", "infection"],
+      "answer": 3,
+      "explanation": "\"infection\" (/ɪnˈfekʃn/) nhấn âm 2; các từ còn lại nhấn âm 1."
+    },
+    {
+      "id": "u1_q4",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["muscle", "habit", "disease", "diet"],
+      "answer": 2,
+      "explanation": "\"disease\" (/dɪˈziːz/) nhấn âm 2; các từ còn lại nhấn âm 1."
+    },
+    {
+      "id": "u1_q5",
+      "type": "mcq",
+      "question": "My grandfather ______ morning Tai Chi in the local park since he retired.",
+      "options": ["practiced", "has practiced", "practices", "is practicing"],
+      "answer": 1,
+      "explanation": "Dấu hiệu \"since he retired\" (từ khi nghỉ hưu đến nay) dùng thì hiện tại hoàn thành: \"has practiced\"."
+    },
+    {
+      "id": "u1_q6",
+      "type": "mcq",
+      "question": "Last month, our school ______ a workshop on mental health for eleventh graders.",
+      "options": ["organizes", "has organized", "organized", "will organize"],
+      "answer": 2,
+      "explanation": "Mốc thời gian quá khứ xác định \"Last month\" dùng thì quá khứ đơn: \"organized\"."
+    },
+    {
+      "id": "u1_q7",
+      "type": "mcq",
+      "question": "Cutting down on processed snacks and sugary drinks helps reduce the risk of heart ______.",
+      "options": ["illness", "disease", "ache", "pain"],
+      "answer": 1,
+      "explanation": "Cụm danh từ cố định \"heart disease\" = bệnh tim mạch."
+    },
+    {
+      "id": "u1_q8",
+      "type": "mcq",
+      "question": "To stay energetic throughout the week, you should ______ at least three times a week.",
+      "options": ["give up", "work out", "pass away", "put off"],
+      "answer": 1,
+      "explanation": "\"work out\" = tập thể dục, rèn luyện thể chất."
+    },
+    {
+      "id": "u1_q9",
+      "type": "mcq",
+      "question": "Getting seven to eight hours of sleep each night is vital for maintaining a strong immune ______.",
+      "options": ["system", "organ", "structure", "network"],
+      "answer": 0,
+      "explanation": "Cụm từ \"immune system\" = hệ miễn dịch."
+    },
+    {
+      "id": "u1_q10",
+      "type": "arrangement",
+      "question": "Arrange the sentences to make a logical paragraph.",
+      "sentences": [
+        "a. In addition, drinking plenty of water instead of soda keeps your body properly hydrated.",
+        "b. Building a healthy routine does not require drastic changes overnight.",
+        "c. Finally, going to bed at a consistent hour allows your brain and muscles to recover.",
+        "d. First, try adding a serving of fresh vegetables to every meal."
+      ],
+      "options": ["b - d - a - c", "d - b - a - c", "b - a - d - c", "a - b - d - c"],
+      "answer": 0,
+      "explanation": "Câu chủ đề (b) → First (d) → In addition (a) → Finally (c)."
+    }
+  ]
+}

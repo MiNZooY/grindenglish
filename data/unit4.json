@@ -1,0 +1,86 @@
+{
+  "id": "unit4",
+  "title": "Unit 4: ASEAN and Viet Nam",
+  "questions": [
+    {
+      "id": "u4_q1",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["<u>c</u>ulture", "<u>c</u>ountry", "<u>c</u>ommunity", "<u>c</u>enter"],
+      "answer": 3,
+      "explanation": "\"c\" trong \"center\" phát âm là /s/, các từ còn lại phát âm là /k/."
+    },
+    {
+      "id": "u4_q2",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["r<u>e</u>gion", "l<u>e</u>ader", "p<u>e</u>ace", "m<u>e</u>mber"],
+      "answer": 3,
+      "explanation": "\"e\" trong \"member\" phát âm là /e/, các từ còn lại phát âm là /iː/."
+    },
+    {
+      "id": "u4_q3",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["promote", "support", "respect", "region"],
+      "answer": 3,
+      "explanation": "\"region\" (/ˈriːdʒən/) nhấn âm 1; các từ còn lại nhấn âm 2."
+    },
+    {
+      "id": "u4_q4",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["volunteer", "cultural", "regional", "national"],
+      "answer": 0,
+      "explanation": "\"volunteer\" (/ˌvɒlənˈtɪə/) nhấn âm 3; các từ còn lại nhấn âm 1."
+    },
+    {
+      "id": "u4_q5",
+      "type": "mcq",
+      "question": "______ in international youth forums helps students build confidence and leadership skills.",
+      "options": ["Participate", "Participating", "Participated", "Participates"],
+      "answer": 1,
+      "explanation": "Danh động từ (Gerund / V-ing) đóng vai trò làm chủ ngữ: \"Participating\"."
+    },
+    {
+      "id": "u4_q6",
+      "type": "mcq",
+      "question": "She really enjoys ______ traditional dishes from different Southeast Asian countries.",
+      "options": ["try", "to try", "trying", "tried"],
+      "answer": 2,
+      "explanation": "Cấu trúc \"enjoy + V-ing\" → \"trying\"."
+    },
+    {
+      "id": "u4_q7",
+      "type": "mcq",
+      "question": "Our student club is looking forward to ______ guests from Thailand and Singapore next week.",
+      "options": ["welcome", "welcoming", "welcomed", "welcomes"],
+      "answer": 1,
+      "explanation": "Cấu trúc \"look forward to + V-ing\" (mong đợi làm gì) → \"welcoming\"."
+    },
+    {
+      "id": "u4_q8",
+      "type": "mcq",
+      "question": "The annual festival aims to foster mutual understanding and cultural ______ among ASEAN nations.",
+      "options": ["exchange", "issue", "barrier", "conflict"],
+      "answer": 0,
+      "explanation": "Cụm từ \"cultural exchange\" = giao lưu văn hóa."
+    },
+    {
+      "id": "u4_q9",
+      "type": "mcq",
+      "question": "Youth volunteers play a vital ______ in organizing community education campaigns.",
+      "options": ["task", "role", "work", "job"],
+      "answer": 1,
+      "explanation": "Cụm cố định \"play a vital role in\" = đóng vai trò quan trọng trong việc gì."
+    },
+    {
+      "id": "u4_q10",
+      "type": "mcq",
+      "question": "All member states have agreed to contribute ______ the region's sustainable development goals.",
+      "options": ["on", "with", "to", "at"],
+      "answer": 2,
+      "explanation": "Cấu trúc \"contribute to\" = đóng góp vào."
+    }
+  ]
+}

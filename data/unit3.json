@@ -1,0 +1,86 @@
+{
+  "id": "unit3",
+  "title": "Unit 3: Cities of the Future (Smart City)",
+  "questions": [
+    {
+      "id": "u3_q1",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["sm<u>a</u>rt", "c<u>a</u>rd", "p<u>a</u>rk", "tr<u>a</u>ffic"],
+      "answer": 3,
+      "explanation": "\"a\" trong \"traffic\" phát âm là /æ/, các từ còn lại (smart, card, park) phát âm là /ɑː/."
+    },
+    {
+      "id": "u3_q2",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["c<u>i</u>ty", "gr<u>i</u>d", "w<u>i</u>reless", "br<u>i</u>dge"],
+      "answer": 2,
+      "explanation": "\"i\" trong \"wireless\" phát âm là /aɪ/, các từ còn lại phát âm là /ɪ/."
+    },
+    {
+      "id": "u3_q3",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["skyline", "rooftop", "garden", "control"],
+      "answer": 3,
+      "explanation": "\"control\" (/kənˈtrəʊl/) nhấn âm 2; các từ còn lại nhấn âm 1."
+    },
+    {
+      "id": "u3_q4",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["resident", "architect", "efficient", "vehicle"],
+      "answer": 2,
+      "explanation": "\"efficient\" (/ɪˈfɪʃnt/) nhấn âm 2; các từ còn lại nhấn âm 1."
+    },
+    {
+      "id": "u3_q5",
+      "type": "mcq",
+      "question": "The new pedestrian boulevard looks very ______ with solar-powered street lamps.",
+      "options": ["attractively", "attractive", "attraction", "attract"],
+      "answer": 1,
+      "explanation": "Sau động từ nối (linking verb) \"look\" dùng tính từ: \"attractive\"."
+    },
+    {
+      "id": "u3_q6",
+      "type": "mcq",
+      "question": "I ______ that investing in public metro lines will significantly reduce air pollution.",
+      "options": ["am believing", "believe", "was believing", "believing"],
+      "answer": 1,
+      "explanation": "\"believe\" là động từ chỉ trạng thái (stative verb), không chia ở thì tiếp diễn."
+    },
+    {
+      "id": "u3_q7",
+      "type": "mcq",
+      "question": "Modern rooftop gardens help cool down high-rise buildings and provide extra green ______ for residents.",
+      "options": ["spaces", "traffic", "sensors", "fares"],
+      "answer": 0,
+      "explanation": "Cụm từ \"green spaces\" = không gian xanh."
+    },
+    {
+      "id": "u3_q8",
+      "type": "mcq",
+      "question": "Smart street sensors can automatically adjust lighting levels to save ______.",
+      "options": ["privacy", "electricity", "population", "congestion"],
+      "answer": 1,
+      "explanation": "\"save electricity\" = tiết kiệm điện năng."
+    },
+    {
+      "id": "u3_q9",
+      "type": "mcq",
+      "question": "This freshly brewed coffee ______ wonderful; it instantly wakes me up.",
+      "options": ["is smelling", "smells", "smelled", "has been smelling"],
+      "answer": 1,
+      "explanation": "\"smell\" khi mô tả mùi hương (động từ nối) không chia tiếp diễn → \"smells\"."
+    },
+    {
+      "id": "u3_q10",
+      "type": "mcq",
+      "question": "Reliable digital ______ allows citizens to pay utility bills and book medical appointments online.",
+      "options": ["infrastructure", "skyscraper", "suburb", "pedestrian"],
+      "answer": 0,
+      "explanation": "\"digital infrastructure\" = hạ tầng số."
+    }
+  ]
+}

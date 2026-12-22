@@ -1,0 +1,92 @@
+{
+  "id": "unit5",
+  "title": "Unit 5: Global Warming",
+  "questions": [
+    {
+      "id": "u5_q1",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["gl<u>o</u>bal", "c<u>o</u>al", "s<u>o</u>lar", "tr<u>o</u>pical"],
+      "answer": 3,
+      "explanation": "\"o\" trong \"tropical\" phát âm là /ɒ/, các từ còn lại phát âm là /əʊ/."
+    },
+    {
+      "id": "u5_q2",
+      "type": "pronunciation",
+      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
+      "options": ["<u>g</u>as", "<u>g</u>lobal", "<u>g</u>reen", "ener<u>g</u>y"],
+      "answer": 3,
+      "explanation": "\"g\" trong \"energy\" phát âm là /dʒ/, các từ còn lại phát âm là /g/."
+    },
+    {
+      "id": "u5_q3",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["carbon", "planet", "pollute", "climate"],
+      "answer": 2,
+      "explanation": "\"pollute\" (/pəˈluːt/) nhấn âm 2; các từ còn lại nhấn âm 1."
+    },
+    {
+      "id": "u5_q4",
+      "type": "stress",
+      "question": "Choose the word that differs from the other three in the position of primary stress.",
+      "options": ["atmosphere", "energy", "recycle", "habitat"],
+      "answer": 2,
+      "explanation": "\"recycle\" (/ˌriːˈsaɪkl/) nhấn âm 2; các từ còn lại nhấn âm 1."
+    },
+    {
+      "id": "u5_q5",
+      "type": "mcq",
+      "question": "______ large amounts of carbon dioxide, factories contribute heavily to air pollution.",
+      "options": ["Emit", "Emitting", "Emitted", "Emits"],
+      "answer": 1,
+      "explanation": "Mệnh đề phân từ hiện tại (V-ing) mang nghĩa chủ động: \"Emitting\" (nhà máy thải ra CO2)."
+    },
+    {
+      "id": "u5_q6",
+      "type": "mcq",
+      "question": "______ by prolonged droughts, many local farmers had to switch to drought-resistant crops.",
+      "options": ["Affecting", "Affected", "Affect", "To affect"],
+      "answer": 1,
+      "explanation": "Mệnh đề phân từ quá khứ (V3/ed) mang nghĩa bị động: \"Affected\" (bị ảnh hưởng bởi hạn hán kéo dài)."
+    },
+    {
+      "id": "u5_q7",
+      "type": "mcq",
+      "question": "Switching to reusable bottles is a simple way to cut ______ on plastic waste.",
+      "options": ["up", "off", "down", "out"],
+      "answer": 2,
+      "explanation": "Cụm động từ \"cut down on\" = cắt giảm."
+    },
+    {
+      "id": "u5_q8",
+      "type": "mcq",
+      "question": "Wind and solar power are clean, ______ energy sources that do not run out.",
+      "options": ["fossil", "renewable", "harmful", "limited"],
+      "answer": 1,
+      "explanation": "\"renewable energy sources\" = các nguồn năng lượng tái tạo."
+    },
+    {
+      "id": "u5_q9",
+      "type": "mcq",
+      "question": "Rising global temperatures ______ in the rapid melting of glaciers and sea-level rise.",
+      "options": ["result", "suffer", "prevent", "cause"],
+      "answer": 0,
+      "explanation": "Cấu trúc \"result in\" = dẫn đến, gây ra (phân biệt với \"result from\" = bắt nguồn từ)."
+    },
+    {
+      "id": "u5_q10",
+      "type": "arrangement",
+      "question": "Arrange the sentences to make a logical paragraph.",
+      "sentences": [
+        "a. For instance, turning off unused lights and unplugging chargers lowers household electricity consumption.",
+        "b. Fighting climate change starts with small choices we make every day.",
+        "c. Ultimately, when millions of people adopt these habits, the combined positive impact is enormous.",
+        "d. Furthermore, walking or taking the bus for short trips cuts down on vehicle emissions."
+      ],
+      "options": ["b - a - d - c", "a - b - d - c", "b - d - a - c", "d - b - a - c"],
+      "answer": 0,
+      "explanation": "Câu chủ đề (b) → ví dụ đầu tiên For instance (a) → bổ sung Furthermore (d) → kết luận Ultimately (c)."
+    }
+  ]
+}
