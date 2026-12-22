@@ -5,88 +5,380 @@
     {
       "id": "u1_q1",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["h<u>ea</u>lth", "br<u>ea</u>k", "w<u>ea</u>lth", "br<u>ea</u>d"],
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "tr<u>ea</u>t",
+        "gr<u>ea</u>t",
+        "m<u>ea</u>t",
+        "l<u>ea</u>d"
+      ],
       "answer": 1,
-      "explanation": "\"ea\" trong \"break\" phát âm là /eɪ/, các từ còn lại (health, wealth, bread) phát âm là /e/."
+      "explanation": "\"ea\" in \"great\" is pronounced /eɪ/, while in \"treat\", \"meat\", and \"lead\" it is pronounced /iː/."
     },
     {
       "id": "u1_q2",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["<u>f</u>itness", "<u>f</u>ruit", "o<u>f</u>", "<u>f</u>ood"],
-      "answer": 2,
-      "explanation": "Chữ \"f\" trong \"of\" phát âm là /v/, các từ còn lại phát âm là /f/."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "<u>h</u>abit",
+        "<u>h</u>onest",
+        "<u>h</u>ealthy",
+        "<u>h</u>elpful"
+      ],
+      "answer": 1,
+      "explanation": "\"h\" in \"honest\" (/ˈɒnɪst/) is silent, while in the other three words it is pronounced /h/."
     },
     {
       "id": "u1_q3",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["vitamin", "exercise", "nutrient", "infection"],
-      "answer": 3,
-      "explanation": "\"infection\" (/ɪnˈfekʃn/) nhấn âm 2; các từ còn lại nhấn âm 1."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "suffer",
+        "balance",
+        "relax",
+        "follow"
+      ],
+      "answer": 2,
+      "explanation": "\"relax\" (/rɪˈlæks/) is stressed on the 2nd syllable; the others are stressed on the 1st syllable."
     },
     {
       "id": "u1_q4",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["muscle", "habit", "disease", "diet"],
-      "answer": 2,
-      "explanation": "\"disease\" (/dɪˈziːz/) nhấn âm 2; các từ còn lại nhấn âm 1."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "balanced",
+        "active",
+        "healthy",
+        "mature"
+      ],
+      "answer": 3,
+      "explanation": "\"mature\" (/məˈtʃʊə/) is stressed on the 2nd syllable; the others are stressed on the 1st syllable."
     },
     {
       "id": "u1_q5",
       "type": "mcq",
-      "question": "My grandfather ______ morning Tai Chi in the local park since he retired.",
-      "options": ["practiced", "has practiced", "practices", "is practicing"],
+      "question": "The doctor will ______ the patient thoroughly to determine the cause of the symptoms.",
+      "options": [
+        "spread",
+        "examine",
+        "suffer",
+        "cure"
+      ],
       "answer": 1,
-      "explanation": "Dấu hiệu \"since he retired\" (từ khi nghỉ hưu đến nay) dùng thì hiện tại hoàn thành: \"has practiced\"."
+      "explanation": "\"examine the patient\" means to check a patient carefully to diagnose the cause of symptoms."
     },
     {
       "id": "u1_q6",
       "type": "mcq",
-      "question": "Last month, our school ______ a workshop on mental health for eleventh graders.",
-      "options": ["organizes", "has organized", "organized", "will organize"],
-      "answer": 2,
-      "explanation": "Mốc thời gian quá khứ xác định \"Last month\" dùng thì quá khứ đơn: \"organized\"."
+      "question": "Advances in medical science have significantly increased the average life ______ in many countries.",
+      "options": [
+        "expectancy",
+        "expectation",
+        "expect",
+        "expectant"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"life expectancy\" (average number of years a person is expected to live)."
     },
     {
       "id": "u1_q7",
       "type": "mcq",
-      "question": "Cutting down on processed snacks and sugary drinks helps reduce the risk of heart ______.",
-      "options": ["illness", "disease", "ache", "pain"],
-      "answer": 1,
-      "explanation": "Cụm danh từ cố định \"heart disease\" = bệnh tim mạch."
+      "question": "To achieve a long and healthy life, it's important to ______ attention to your diet and nutrition.",
+      "options": [
+        "take",
+        "put",
+        "pay",
+        "make"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"pay attention to\"."
     },
     {
       "id": "u1_q8",
       "type": "mcq",
-      "question": "To stay energetic throughout the week, you should ______ at least three times a week.",
-      "options": ["give up", "work out", "pass away", "put off"],
-      "answer": 1,
-      "explanation": "\"work out\" = tập thể dục, rèn luyện thể chất."
+      "question": "Electronic devices such as smartphones and computers ______ blue light, which can disrupt your sleep.",
+      "options": [
+        "give off",
+        "take in",
+        "use up",
+        "get over"
+      ],
+      "answer": 0,
+      "explanation": "\"give off\" means to emit or produce (light, heat, smell)."
     },
     {
       "id": "u1_q9",
       "type": "mcq",
-      "question": "Getting seven to eight hours of sleep each night is vital for maintaining a strong immune ______.",
-      "options": ["system", "organ", "structure", "network"],
-      "answer": 0,
-      "explanation": "Cụm từ \"immune system\" = hệ miễn dịch."
+      "question": "In recent years, he ______ smoking to improve his lung health.",
+      "options": [
+        "stopped",
+        "stops",
+        "has stopped",
+        "had stopped"
+      ],
+      "answer": 2,
+      "explanation": "\"In recent years\" signals the Present Perfect tense: \"has stopped\"."
     },
     {
       "id": "u1_q10",
+      "type": "mcq",
+      "question": "Many people find that they need to ______ sugary drinks and sodas to better manage their weight.",
+      "options": [
+        "turn down",
+        "get over",
+        "work out",
+        "give up"
+      ],
+      "answer": 3,
+      "explanation": "\"give up\" means to stop consuming or doing something."
+    },
+    {
+      "id": "u1_q11",
+      "type": "mcq",
+      "question": "People who ______ from high levels of stress are more likely to experience mental health issues.",
+      "options": [
+        "prevent",
+        "suffer",
+        "expect",
+        "deny"
+      ],
+      "answer": 1,
+      "explanation": "Collocation: \"suffer from\" (experience pain, stress, or illness)."
+    },
+    {
+      "id": "u1_q12",
+      "type": "mcq",
+      "question": "Drinking water ______ throughout the day is crucial for supporting bodily functions.",
+      "options": [
+        "positively",
+        "happily",
+        "properly",
+        "especially"
+      ],
+      "answer": 2,
+      "explanation": "\"properly\" means in the right/appropriate way."
+    },
+    {
+      "id": "u1_q13",
+      "type": "mcq",
+      "question": "A balanced diet rich in essential ______ is key to maintaining a long and healthy life.",
+      "options": [
+        "labels",
+        "tools",
+        "nutrients",
+        "organisms"
+      ],
+      "answer": 2,
+      "explanation": "\"essential nutrients\" are substances needed for health and growth."
+    },
+    {
+      "id": "u1_q14",
+      "type": "mcq",
+      "question": "She ______ a variety of fruits and vegetables in her diet for five years.",
+      "options": [
+        "includes",
+        "has included",
+        "will include",
+        "had included"
+      ],
+      "answer": 1,
+      "explanation": "\"for five years\" signals the Present Perfect tense: \"has included\"."
+    },
+    {
+      "id": "u1_q15",
+      "type": "mcq",
+      "question": "Consuming fresh and clean ingredients is essential to avoid food ______ and maintain good health.",
+      "options": [
+        "poisonously",
+        "poisonous",
+        "poison",
+        "poisoning"
+      ],
+      "answer": 3,
+      "explanation": "Compound noun: \"food poisoning\"."
+    },
+    {
+      "id": "u1_q16",
+      "type": "mcq",
+      "question": "______ regularly can improve your sleep quality.",
+      "options": [
+        "Giving up",
+        "Working out",
+        "Taking up",
+        "Standing out"
+      ],
+      "answer": 1,
+      "explanation": "\"Working out\" means exercising regularly."
+    },
+    {
+      "id": "u1_q17",
+      "type": "mcq",
+      "question": "In 2018, the government ______ a national campaign to encourage citizens to adopt healthier lifestyles.",
+      "options": [
+        "launched",
+        "has launched",
+        "had launched",
+        "launches"
+      ],
+      "answer": 0,
+      "explanation": "\"In 2018\" is a specific past time, requiring the Past Simple tense: \"launched\"."
+    },
+    {
+      "id": "u1_q18",
+      "type": "mcq",
+      "question": "Vaccination is a key strategy in preventing the ______ of infectious diseases.",
+      "options": [
+        "treatment",
+        "spread",
+        "recipe",
+        "illness"
+      ],
+      "answer": 1,
+      "explanation": "\"prevent the spread of\" means stop diseases from spreading."
+    },
+    {
+      "id": "u1_q19",
+      "type": "mcq",
+      "question": "Washing your hands regularly is one of the best ways to protect yourself from harmful ______.",
+      "options": [
+        "strengths",
+        "abilities",
+        "virus",
+        "germs"
+      ],
+      "answer": 3,
+      "explanation": "\"harmful germs\" (plural noun; singular \"virus\" lacks an article)."
+    },
+    {
+      "id": "u1_q20",
+      "type": "mcq",
+      "question": "Living a long and healthy life involves making consistent, positive lifestyle ______.",
+      "options": [
+        "choices",
+        "rules",
+        "limits",
+        "impacts"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"lifestyle choices\"."
+    },
+    {
+      "id": "u1_q21",
+      "type": "mcq",
+      "question": "Engaging in mindfulness practices such as meditation can significantly reduce stress ______.",
+      "options": [
+        "levels",
+        "amounts",
+        "sizes",
+        "quantities"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"stress levels\"."
+    },
+    {
+      "id": "u1_q22",
+      "type": "mcq",
+      "question": "Regular physical activity strengthens the heart, muscles, and bones, while also improving ______ clarity.",
+      "options": [
+        "mental",
+        "physical",
+        "cultural",
+        "active"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"mental clarity\"."
+    },
+    {
+      "id": "u1_q23",
+      "type": "mcq",
+      "question": "Early detection of potential health issues can lead to more effective treatments and better ______.",
+      "options": [
+        "outcomes",
+        "incomes",
+        "outputs",
+        "drawbacks"
+      ],
+      "answer": 0,
+      "explanation": "\"better outcomes\" means better medical/health results."
+    },
+    {
+      "id": "u1_q24",
+      "type": "mcq",
+      "question": "A country's economic strength relies heavily on a healthy ______.",
+      "options": [
+        "workforce",
+        "workspace",
+        "workload",
+        "workshop"
+      ],
+      "answer": 0,
+      "explanation": "\"workforce\" means all the people available for work in a country."
+    },
+    {
+      "id": "u1_q25",
+      "type": "mcq",
+      "question": "It is essential to follow a regular sleep schedule and minimize light ______ at night.",
+      "options": [
+        "exposure",
+        "combination",
+        "invention",
+        "condition"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"light exposure\"."
+    },
+    {
+      "id": "u1_q26",
+      "type": "mcq",
+      "question": "The local Seniors' Association is delighted to invite all residents to a special ______ party.",
+      "options": [
+        "celebratory",
+        "celebration",
+        "celebrate",
+        "celebrating"
+      ],
+      "answer": 0,
+      "explanation": "An adjective is needed before \"party\": \"celebratory\" (marking a special occasion)."
+    },
+    {
+      "id": "u1_q27",
       "type": "arrangement",
       "question": "Arrange the sentences to make a logical paragraph.",
       "sentences": [
-        "a. In addition, drinking plenty of water instead of soda keeps your body properly hydrated.",
-        "b. Building a healthy routine does not require drastic changes overnight.",
-        "c. Finally, going to bed at a consistent hour allows your brain and muscles to recover.",
-        "d. First, try adding a serving of fresh vegetables to every meal."
+        "a. Maintaining a balanced diet rich in fruits, vegetables, and whole grains ensures the body gets essential nutrients.",
+        "b. Additionally, regular physical activity helps maintain a healthy weight and reduces the risk of chronic diseases.",
+        "c. Firstly, getting enough sleep is crucial for overall health and well-being.",
+        "d. Finally, managing stress through techniques like meditation and mindfulness promotes mental and emotional health.",
+        "e. Living a long and healthy life requires a combination of good habits and lifestyle choices."
       ],
-      "options": ["b - d - a - c", "d - b - a - c", "b - a - d - c", "a - b - d - c"],
+      "options": [
+        "e - c - a - b - d",
+        "a - c - d - e - b",
+        "c - e - b - a - d",
+        "b - e - b - a - d"
+      ],
       "answer": 0,
-      "explanation": "Câu chủ đề (b) → First (d) → In addition (a) → Finally (c)."
+      "explanation": "Topic sentence (e) → Firstly (c) → diet (a) → Additionally (b) → Finally (d)."
+    },
+    {
+      "id": "u1_q28",
+      "type": "arrangement",
+      "question": "Arrange the sentences to make a complete conversation.",
+      "sentences": [
+        "a. Nam: That's great! Do you also exercise?",
+        "b. Mai: Yes, I jog in the park every morning. What about you?",
+        "c. Nam: What do you usually do to keep fit, Mai?",
+        "d. Mai: I try to eat a balanced diet with lots of vegetables and less sugar.",
+        "e. Nam: I play football with my friends on weekends. It helps me reduce stress."
+      ],
+      "options": [
+        "c - d - a - b - e",
+        "c - b - a - d - e",
+        "d - c - a - b - e",
+        "a - b - c - d - e"
+      ],
+      "answer": 0,
+      "explanation": "Nam asks (c) → Mai answers about diet (d) → Nam asks about exercise (a) → Mai answers & asks back (b) → Nam replies (e)."
     }
   ]
 }
