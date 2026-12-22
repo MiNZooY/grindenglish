@@ -5,88 +5,360 @@
     {
       "id": "u5_q1",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["gl<u>o</u>bal", "c<u>o</u>al", "s<u>o</u>lar", "tr<u>o</u>pical"],
-      "answer": 3,
-      "explanation": "\"o\" trong \"tropical\" phát âm là /ɒ/, các từ còn lại phát âm là /əʊ/."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "carb<u>o</u>n",
+        "gl<u>o</u>bal",
+        "n<u>o</u>tice",
+        "<u>o</u>cean"
+      ],
+      "answer": 0,
+      "explanation": "\"o\" in \"carbon\" (/ˈkɑːbən/) is pronounced /ə/, while in the other three words it is pronounced /əʊ/."
     },
     {
       "id": "u5_q2",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["<u>g</u>as", "<u>g</u>lobal", "<u>g</u>reen", "ener<u>g</u>y"],
-      "answer": 3,
-      "explanation": "\"g\" trong \"energy\" phát âm là /dʒ/, các từ còn lại phát âm là /g/."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "m<u>e</u>thod",
+        "<u>e</u>mission",
+        "chall<u>e</u>nge",
+        "r<u>e</u>newable"
+      ],
+      "answer": 0,
+      "explanation": "\"e\" in \"method\" (/ˈmeθəd/) is pronounced /e/, while in the other three words it is pronounced /ɪ/."
     },
     {
       "id": "u5_q3",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["carbon", "planet", "pollute", "climate"],
-      "answer": 2,
-      "explanation": "\"pollute\" (/pəˈluːt/) nhấn âm 2; các từ còn lại nhấn âm 1."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "escape",
+        "release",
+        "destroy",
+        "limit"
+      ],
+      "answer": 3,
+      "explanation": "\"limit\" (/ˈlɪmɪt/) is stressed on the 1st syllable; the others are stressed on the 2nd syllable."
     },
     {
       "id": "u5_q4",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["atmosphere", "energy", "recycle", "habitat"],
-      "answer": 2,
-      "explanation": "\"recycle\" (/ˌriːˈsaɪkl/) nhấn âm 2; các từ còn lại nhấn âm 1."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "material",
+        "renewable",
+        "environment",
+        "temperature"
+      ],
+      "answer": 3,
+      "explanation": "\"temperature\" (/ˈtemprətʃə/) is stressed on the 1st syllable; the others are stressed on the 2nd syllable."
     },
     {
       "id": "u5_q5",
       "type": "mcq",
-      "question": "______ large amounts of carbon dioxide, factories contribute heavily to air pollution.",
-      "options": ["Emit", "Emitting", "Emitted", "Emits"],
+      "question": "______ like carbon dioxide and methane are major contributors to global warming.",
+      "options": [
+        "Sea levels",
+        "Greenhouse gases",
+        "Human activities",
+        "Heat-trapping pollutants"
+      ],
       "answer": 1,
-      "explanation": "Mệnh đề phân từ hiện tại (V-ing) mang nghĩa chủ động: \"Emitting\" (nhà máy thải ra CO2)."
+      "explanation": "\"Greenhouse gases\" include carbon dioxide (CO2) and methane (CH4)."
     },
     {
       "id": "u5_q6",
       "type": "mcq",
-      "question": "______ by prolonged droughts, many local farmers had to switch to drought-resistant crops.",
-      "options": ["Affecting", "Affected", "Affect", "To affect"],
-      "answer": 1,
-      "explanation": "Mệnh đề phân từ quá khứ (V3/ed) mang nghĩa bị động: \"Affected\" (bị ảnh hưởng bởi hạn hán kéo dài)."
+      "question": "When fossil fuels are burned, they ______ carbon dioxide and methane into the atmosphere.",
+      "options": [
+        "waste",
+        "achieve",
+        "release",
+        "balance"
+      ],
+      "answer": 2,
+      "explanation": "\"release ... into the atmosphere\" means emit gases into the air."
     },
     {
       "id": "u5_q7",
       "type": "mcq",
-      "question": "Switching to reusable bottles is a simple way to cut ______ on plastic waste.",
-      "options": ["up", "off", "down", "out"],
-      "answer": 2,
-      "explanation": "Cụm động từ \"cut down on\" = cắt giảm."
+      "question": "Rising sea levels ______ from the melting of polar ice caps due to global warming.",
+      "options": [
+        "prevent",
+        "result",
+        "suffer",
+        "protect"
+      ],
+      "answer": 1,
+      "explanation": "\"result from\" means to be caused by."
     },
     {
       "id": "u5_q8",
       "type": "mcq",
-      "question": "Wind and solar power are clean, ______ energy sources that do not run out.",
-      "options": ["fossil", "renewable", "harmful", "limited"],
+      "question": "______ more greenhouse gases, human activities are speeding up global warming.",
+      "options": [
+        "Produce",
+        "Producing",
+        "Produced",
+        "Produces"
+      ],
       "answer": 1,
-      "explanation": "\"renewable energy sources\" = các nguồn năng lượng tái tạo."
+      "explanation": "Present participle clause (active meaning): \"Producing\"."
     },
     {
       "id": "u5_q9",
       "type": "mcq",
-      "question": "Rising global temperatures ______ in the rapid melting of glaciers and sea-level rise.",
-      "options": ["result", "suffer", "prevent", "cause"],
+      "question": "______ by the effects of global warming, scientists are urging immediate action.",
+      "options": [
+        "Worried",
+        "Worrying",
+        "Worries",
+        "Worry"
+      ],
       "answer": 0,
-      "explanation": "Cấu trúc \"result in\" = dẫn đến, gây ra (phân biệt với \"result from\" = bắt nguồn từ)."
+      "explanation": "Past participle adjective describing how scientists feel: \"Worried\"."
     },
     {
       "id": "u5_q10",
+      "type": "mcq",
+      "question": "______ too many greenhouse gases into the atmosphere, human activities are accelerating global warming.",
+      "options": [
+        "Released",
+        "Releasing",
+        "Releases",
+        "Release"
+      ],
+      "answer": 1,
+      "explanation": "Present participle clause (active meaning): \"Releasing\"."
+    },
+    {
+      "id": "u5_q11",
+      "type": "mcq",
+      "question": "______ for their wood, rainforests are shrinking rapidly, leading to loss of biodiversity.",
+      "options": [
+        "Cut",
+        "Cutting",
+        "Cuts",
+        "To Cutting"
+      ],
+      "answer": 0,
+      "explanation": "Past participle clause (passive meaning — rainforests are cut): \"Cut\"."
+    },
+    {
+      "id": "u5_q12",
+      "type": "mcq",
+      "question": "Many scientists emphasize the need to reduce ______ emissions as they are a major source of black carbon.",
+      "options": [
+        "crop",
+        "soil",
+        "coal",
+        "soot"
+      ],
+      "answer": 2,
+      "explanation": "\"coal emissions\" are a major source of black carbon."
+    },
+    {
+      "id": "u5_q13",
+      "type": "mcq",
+      "question": "People are beginning to see how to ______ global progress on climate change.",
+      "options": [
+        "take",
+        "make",
+        "get",
+        "do"
+      ],
+      "answer": 1,
+      "explanation": "Collocation: \"make progress\"."
+    },
+    {
+      "id": "u5_q14",
+      "type": "mcq",
+      "question": "If we continue to pollute the air, the ______ will be harmful to both people and wildlife.",
+      "options": [
+        "amounts",
+        "causes",
+        "consequences",
+        "solutions"
+      ],
+      "answer": 2,
+      "explanation": "\"consequences\" means results or effects (usually negative)."
+    },
+    {
+      "id": "u5_q15",
+      "type": "mcq",
+      "question": "Many governments are imposing taxes on ______ emissions to encourage cleaner energy production.",
+      "options": [
+        "human activity",
+        "global warming",
+        "sea level",
+        "fossil fuel"
+      ],
+      "answer": 3,
+      "explanation": "\"fossil fuel emissions\"."
+    },
+    {
+      "id": "u5_q16",
+      "type": "mcq",
+      "question": "The ______ of climate change on agriculture could lead to food shortages and increased prices.",
+      "options": [
+        "farmland",
+        "value",
+        "factor",
+        "impact"
+      ],
+      "answer": 3,
+      "explanation": "Collocation: \"the impact of A on B\"."
+    },
+    {
+      "id": "u5_q17",
+      "type": "mcq",
+      "question": "To combat the negative effects of global warming on ______, sustainable farming practices are becoming increasingly important.",
+      "options": [
+        "soil",
+        "leaflet",
+        "methane",
+        "soot"
+      ],
+      "answer": 0,
+      "explanation": "\"soil\" connects directly with \"sustainable farming practices\"."
+    },
+    {
+      "id": "u5_q18",
+      "type": "mcq",
+      "question": "______ for fuel, wood releases carbon dioxide.",
+      "options": [
+        "Burning",
+        "Burnt",
+        "Burn",
+        "To burning"
+      ],
+      "answer": 1,
+      "explanation": "Past participle clause (passive meaning — when wood is burnt): \"Burnt\"."
+    },
+    {
+      "id": "u5_q19",
+      "type": "mcq",
+      "question": "______ too much of the sun's heat, greenhouse gases stop it from escaping back into space.",
+      "options": [
+        "Trapped",
+        "Trapping",
+        "Trap",
+        "To trapping"
+      ],
+      "answer": 1,
+      "explanation": "Present participle clause (active meaning): \"Trapping\"."
+    },
+    {
+      "id": "u5_q20",
+      "type": "mcq",
+      "question": "We need to cut ______ on single-use plastics to protect our fragile environment.",
+      "options": [
+        "down",
+        "up",
+        "off",
+        "out"
+      ],
+      "answer": 0,
+      "explanation": "Phrasal verb: \"cut down on\" (reduce)."
+    },
+    {
+      "id": "u5_q21",
+      "type": "mcq",
+      "question": "Deforestation and burning fossil fuels are the main causes of ______ warming.",
+      "options": [
+        "global",
+        "local",
+        "regional",
+        "universal"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"global warming\"."
+    },
+    {
+      "id": "u5_q22",
+      "type": "mcq",
+      "question": "The melting of polar ice ______ is a direct consequence of rising global temperatures.",
+      "options": [
+        "caps",
+        "peaks",
+        "tops",
+        "mountains"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"polar ice caps\"."
+    },
+    {
+      "id": "u5_q23",
+      "type": "mcq",
+      "question": "______ with smart sensors, the building can save a considerable amount of energy.",
+      "options": [
+        "Equipping",
+        "Equipped",
+        "To equip",
+        "Equip"
+      ],
+      "answer": 1,
+      "explanation": "Past participle clause (passive meaning — the building is equipped): \"Equipped\"."
+    },
+    {
+      "id": "u5_q24",
+      "type": "mcq",
+      "question": "Teenagers everywhere are becoming more and more ______ about the environment.",
+      "options": [
+        "worry",
+        "worrying",
+        "worried",
+        "to worry"
+      ],
+      "answer": 2,
+      "explanation": "Adjective \"worried about\" describes people's feelings."
+    },
+    {
+      "id": "u5_q25",
+      "type": "mcq",
+      "question": "Deforestation ______ approximately 400,000 hectares since 2005.",
+      "options": [
+        "increased by",
+        "has increased",
+        "increased to",
+        "has increased by"
+      ],
+      "answer": 3,
+      "explanation": "\"since 2005\" requires Present Perfect, and \"by\" is needed before the amount of increase → \"has increased by\"."
+    },
+    {
+      "id": "u5_q26",
+      "type": "mcq",
+      "question": "The students apologized for ______ late for the climate change workshop this morning.",
+      "options": [
+        "be",
+        "being",
+        "been",
+        "to be"
+      ],
+      "answer": 1,
+      "explanation": "\"apologize for + V-ing\" → \"being\"."
+    },
+    {
+      "id": "u5_q27",
       "type": "arrangement",
       "question": "Arrange the sentences to make a logical paragraph.",
       "sentences": [
-        "a. For instance, turning off unused lights and unplugging chargers lowers household electricity consumption.",
-        "b. Fighting climate change starts with small choices we make every day.",
-        "c. Ultimately, when millions of people adopt these habits, the combined positive impact is enormous.",
-        "d. Furthermore, walking or taking the bus for short trips cuts down on vehicle emissions."
+        "a. Reducing carbon footprints at an individual level can make a meaningful impact on global warming.",
+        "b. Additionally, small daily actions, like conserving energy and reducing waste, contribute to overall emissions reduction.",
+        "c. Together, these efforts help combat climate change and preserve the environment for future generations.",
+        "d. Many people are unaware of how their daily habits contribute to global warming.",
+        "e. With greater awareness and small lifestyle changes, everyone can play a role in slowing down global warming."
       ],
-      "options": ["b - a - d - c", "a - b - d - c", "b - d - a - c", "d - b - a - c"],
+      "options": [
+        "d - a - b - c - e",
+        "d - b - a - c - e",
+        "a - d - b - e - c",
+        "a - c - b - d - e"
+      ],
       "answer": 0,
-      "explanation": "Câu chủ đề (b) → ví dụ đầu tiên For instance (a) → bổ sung Furthermore (d) → kết luận Ultimately (c)."
+      "explanation": "Problem (d) → individual action (a) → Additionally (b) → Together, these efforts (c) → conclusion (e)."
     }
   ]
 }
