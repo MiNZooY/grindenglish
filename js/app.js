@@ -50,8 +50,6 @@ const el = {
   quizProgressText: document.getElementById("quizProgressText"),
   quizTimer: document.getElementById("quizTimer"),
   progressBar: document.getElementById("progressBar"),
-  singleQuestionCard: document.getElementById("singleQuestionCard"),
-  allQuestionsList: document.getElementById("allQuestionsList"),
   questionTypeTag: document.getElementById("questionTypeTag"),
   questionUnitTag: document.getElementById("questionUnitTag"),
   questionText: document.getElementById("questionText"),
@@ -298,18 +296,9 @@ function launchQuiz(quizId, title, rawQuestions) {
   el.quizTitle.textContent = title;
   el.quizModeBadge.textContent = state.mode === "practice" ? "Chế độ: Luyện tập" : "Chế độ: Thi thử";
 
-  const isPractice = state.mode === "practice";
-  el.singleQuestionCard.classList.toggle("hidden", isPractice);
-  el.allQuestionsList.classList.toggle("hidden", !isPractice);
-
   startTimer();
   switchView("quiz");
-
-  if (isPractice) {
-    renderAllQuestions();
-  } else {
-    renderCurrentQuestion();
-  }
+  renderCurrentQuestion();
 }
 
 function startTimer() {
@@ -329,8 +318,6 @@ function stopTimer() {
   }
 }
 
-/* ---------- Chế độ Thi thử (1 câu/màn hình) ---------- */
-
 function renderCurrentQuestion() {
   const quiz = state.activeQuiz;
   if (!quiz) return;
@@ -339,6 +326,7 @@ function renderCurrentQuestion() {
   const total = quiz.questions.length;
   const q = quiz.questions[idx];
   const selected = quiz.answers[idx];
+  const isAnswered = selected !== undefined;
 
   el.quizProgressText.textContent = `Câu ${idx + 1} / ${total}`;
   el.progressBar.style.width = `${((idx + 1) / total) * 100}%`;
@@ -359,7 +347,14 @@ function renderCurrentQuestion() {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "option-btn";
-    if (selected === optIdx) btn.classList.add("selected");
+
+    if (state.mode === "practice" && isAnswered) {
+      btn.disabled = true;
+      if (optIdx === q.displayAnswer) btn.classList.add("correct");
+      else if (optIdx === selected) btn.classList.add("wrong");
+    } else if (selected === optIdx) {
+      btn.classList.add("selected");
+    }
 
     const renderedText = q.type === "pronunciation" ? renderSafeUnderline(optText) : escapeHtml(optText);
     btn.innerHTML = `
@@ -370,7 +365,12 @@ function renderCurrentQuestion() {
     el.optionsList.appendChild(btn);
   });
 
-  el.explanationBox.classList.add("hidden");
+  if (state.mode === "practice" && isAnswered && q.explanation) {
+    el.explanationText.textContent = q.explanation;
+    el.explanationBox.classList.remove("hidden");
+  } else {
+    el.explanationBox.classList.add("hidden");
+  }
 
   el.btnPrev.disabled = idx === 0;
   const isLast = idx === total - 1;
@@ -383,109 +383,11 @@ function renderCurrentQuestion() {
 function handleSelectOption(optIdx) {
   const quiz = state.activeQuiz;
   if (!quiz) return;
-  quiz.answers[quiz.currentIndex] = optIdx;
+  const idx = quiz.currentIndex;
+  if (state.mode === "practice" && quiz.answers[idx] !== undefined) return;
+  quiz.answers[idx] = optIdx;
   renderCurrentQuestion();
 }
-
-/* ---------- Chế độ Luyện tập (Hiện toàn bộ câu hỏi) ---------- */
-
-function updatePracticeProgress() {
-  const quiz = state.activeQuiz;
-  if (!quiz) return;
-  const total = quiz.questions.length;
-  const answered = Object.keys(quiz.answers).length;
-  el.quizProgressText.textContent = `Đã làm ${answered} / ${total} câu`;
-  el.progressBar.style.width = `${(answered / total) * 100}%`;
-}
-
-function populatePracticeCard(card, i) {
-  const quiz = state.activeQuiz;
-  const q = quiz.questions[i];
-  const selected = quiz.answers[i];
-  const isAnswered = selected !== undefined;
-
-  const sentencesHtml =
-    q.sentences && q.sentences.length > 0
-      ? `<div class="sentences-box">${q.sentences.map((s) => `<p>${escapeHtml(s)}</p>`).join("")}</div>`
-      : "";
-
-  const explanationHtml =
-    isAnswered && q.explanation
-      ? `<div class="explanation-box"><strong>Giải thích:</strong> ${escapeHtml(q.explanation)}</div>`
-      : "";
-
-  card.innerHTML = `
-    <div class="question-top">
-      <span class="type-tag">${escapeHtml(TYPE_LABELS[q.type] || "Trắc nghiệm")}</span>
-      <span class="unit-tag">${escapeHtml(q.unitTitle || "")}</span>
-    </div>
-    <div class="question-text">Câu ${i + 1}. ${escapeHtml(q.question)}</div>
-    ${sentencesHtml}
-    <div class="options-list"></div>
-    ${explanationHtml}
-  `;
-
-  const optContainer = card.querySelector(".options-list");
-  q.displayOptions.forEach((optText, optIdx) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "option-btn";
-
-    if (isAnswered) {
-      btn.disabled = true;
-      if (optIdx === q.displayAnswer) btn.classList.add("correct");
-      else if (optIdx === selected) btn.classList.add("wrong");
-    }
-
-    const renderedText = q.type === "pronunciation" ? renderSafeUnderline(optText) : escapeHtml(optText);
-    btn.innerHTML = `
-      <span class="option-letter">${LETTERS[optIdx]}</span>
-      <span class="option-content">${renderedText}</span>
-    `;
-    btn.addEventListener("click", () => handlePracticeSelect(i, optIdx));
-    optContainer.appendChild(btn);
-  });
-}
-
-function renderAllQuestions() {
-  const quiz = state.activeQuiz;
-  if (!quiz) return;
-  el.allQuestionsList.innerHTML = "";
-
-  quiz.questions.forEach((_, i) => {
-    const card = document.createElement("div");
-    card.id = `practice-q-${i}`;
-    card.className = "card question-card";
-    populatePracticeCard(card, i);
-    el.allQuestionsList.appendChild(card);
-  });
-
-  const finishBtn = document.createElement("button");
-  finishBtn.type = "button";
-  finishBtn.className = "btn btn-success";
-  finishBtn.style.width = "100%";
-  finishBtn.textContent = "Hoàn thành & Xem tổng kết điểm";
-  finishBtn.addEventListener("click", finishQuiz);
-  el.allQuestionsList.appendChild(finishBtn);
-
-  updatePracticeProgress();
-  renderNavigator();
-}
-
-function handlePracticeSelect(qIdx, optIdx) {
-  const quiz = state.activeQuiz;
-  if (!quiz || quiz.answers[qIdx] !== undefined) return;
-  quiz.answers[qIdx] = optIdx;
-  quiz.currentIndex = qIdx;
-
-  const card = document.getElementById(`practice-q-${qIdx}`);
-  if (card) populatePracticeCard(card, qIdx);
-
-  updatePracticeProgress();
-  renderNavigator();
-}
-
-/* ---------- Bảng danh sách câu hỏi ---------- */
 
 function renderNavigator() {
   const quiz = state.activeQuiz;
@@ -509,19 +411,11 @@ function renderNavigator() {
 
     dot.addEventListener("click", () => {
       quiz.currentIndex = i;
-      if (state.mode === "practice") {
-        const target = document.getElementById(`practice-q-${i}`);
-        if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
-        renderNavigator();
-      } else {
-        renderCurrentQuestion();
-      }
+      renderCurrentQuestion();
     });
     el.questionNavigator.appendChild(dot);
   });
 }
-
-/* ---------- Nộp bài & Kết quả ---------- */
 
 function finishQuiz() {
   const quiz = state.activeQuiz;
