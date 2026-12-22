@@ -1,0 +1,364 @@
+{
+  "id": "unit2",
+  "title": "Unit 2: The Generation Gap",
+  "questions": [
+    {
+      "id": "u2_q1",
+      "type": "pronunciation",
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "<u>a</u>dapt",
+        "<u>a</u>bility",
+        "<u>a</u>ttend",
+        "<u>a</u>rgument"
+      ],
+      "answer": 3,
+      "explanation": "\"a\" in \"argument\" (/ˈɑːɡjumənt/) is pronounced /ɑː/, while in \"adapt\", \"ability\", and \"attend\" it is pronounced /ə/."
+    },
+    {
+      "id": "u2_q2",
+      "type": "pronunciation",
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "<u>ex</u>perience",
+        "<u>ex</u>tended",
+        "<u>ex</u>cellent",
+        "<u>ex</u>ample"
+      ],
+      "answer": 2,
+      "explanation": "\"ex\" in \"excellent\" (/ˈeksələnt/) is stressed with /e/, whereas in \"experience\", \"extended\", and \"example\" it is unstressed starting with /ɪ/."
+    },
+    {
+      "id": "u2_q3",
+      "type": "stress",
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "conflict",
+        "freedom",
+        "value",
+        "result"
+      ],
+      "answer": 3,
+      "explanation": "\"result\" (/rɪˈzʌlt/) is stressed on the 2nd syllable; the others (as nouns) are stressed on the 1st syllable."
+    },
+    {
+      "id": "u2_q4",
+      "type": "stress",
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "historical",
+        "economic",
+        "creative",
+        "traditional"
+      ],
+      "answer": 1,
+      "explanation": "\"economic\" (/ˌiːkəˈnɒmɪk/) is stressed on the 3rd syllable; the others are stressed on the 2nd syllable."
+    },
+    {
+      "id": "u2_q5",
+      "type": "mcq",
+      "question": "The younger generation is often ______ about how their grandparents lived without modern technology.",
+      "options": [
+        "digital",
+        "worried",
+        "curious",
+        "critical"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"curious about\" (eager to know or learn about something)."
+    },
+    {
+      "id": "u2_q6",
+      "type": "mcq",
+      "question": "To ______ daily arguments, grandparents and grandchildren should make an effort to understand each other's viewpoints and preferences.",
+      "options": [
+        "express",
+        "avoid",
+        "expect",
+        "provide"
+      ],
+      "answer": 1,
+      "explanation": "\"avoid daily arguments\" means to prevent arguments from happening."
+    },
+    {
+      "id": "u2_q7",
+      "type": "mcq",
+      "question": "Modern technology has influenced the cultural ______ of younger generations, creating a gap with older generations.",
+      "options": [
+        "values",
+        "conditions",
+        "differences",
+        "characteristics"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"cultural values\"."
+    },
+    {
+      "id": "u2_q8",
+      "type": "mcq",
+      "question": "Parents sometimes face ______ with their children about career choices.",
+      "options": [
+        "agree",
+        "agreeable",
+        "agreements",
+        "disagreements"
+      ],
+      "answer": 3,
+      "explanation": "A noun is needed after \"face\"; context of generation gap → \"disagreements\"."
+    },
+    {
+      "id": "u2_q9",
+      "type": "mcq",
+      "question": "Because of the new school policy, students ______ wear uniforms.",
+      "options": [
+        "can",
+        "should",
+        "must",
+        "have to"
+      ],
+      "answer": 3,
+      "explanation": "\"have to\" expresses an external obligation imposed by a rule or policy."
+    },
+    {
+      "id": "u2_q10",
+      "type": "mcq",
+      "question": "Parents often ______ about how the younger generation spends too much time on social media.",
+      "options": [
+        "complain",
+        "limit",
+        "wonder",
+        "support"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"complain about\"."
+    },
+    {
+      "id": "u2_q11",
+      "type": "mcq",
+      "question": "The need to limit ______ is a common topic in parenting blogs and forums.",
+      "options": [
+        "digital native",
+        "traditional view",
+        "screen time",
+        "social change"
+      ],
+      "answer": 2,
+      "explanation": "\"limit screen time\" = reduce the amount of time spent using electronic screens."
+    },
+    {
+      "id": "u2_q12",
+      "type": "mcq",
+      "question": "The younger generation tends to ______ with platforms to suit their needs.",
+      "options": [
+        "experience",
+        "cause",
+        "experiment",
+        "gain"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"experiment with\" (try out new methods or platforms)."
+    },
+    {
+      "id": "u2_q13",
+      "type": "mcq",
+      "question": "Many children of doctors and nurses are inspired to follow ______ the footsteps of their parents, entering the medical field.",
+      "options": [
+        "of",
+        "with",
+        "on",
+        "in"
+      ],
+      "answer": 3,
+      "explanation": "Idiom: \"follow in the footsteps of someone\"."
+    },
+    {
+      "id": "u2_q14",
+      "type": "mcq",
+      "question": "As the eldest child in the family, I ______ take on the responsibility of caring for my younger siblings.",
+      "options": [
+        "have to",
+        "must",
+        "should",
+        "can"
+      ],
+      "answer": 0,
+      "explanation": "\"have to\" expresses an obligation resulting from family circumstances."
+    },
+    {
+      "id": "u2_q15",
+      "type": "mcq",
+      "question": "Many teenagers feel that ______ values are irrelevant in today's fast-paced world, contributing to the generation gap.",
+      "options": [
+        "modern",
+        "traditional",
+        "social",
+        "special"
+      ],
+      "answer": 1,
+      "explanation": "\"traditional values\" contrasts with \"today's fast-paced world\"."
+    },
+    {
+      "id": "u2_q16",
+      "type": "mcq",
+      "question": "Differences in attitudes towards technology can cause ______ between generations.",
+      "options": [
+        "conflict",
+        "expectation",
+        "agreement",
+        "opinion"
+      ],
+      "answer": 0,
+      "explanation": "\"cause conflict between generations\"."
+    },
+    {
+      "id": "u2_q17",
+      "type": "mcq",
+      "question": "Many parents are concerned about the impact of the hours their children spend ______ electronic devices.",
+      "options": [
+        "up",
+        "for",
+        "on",
+        "to"
+      ],
+      "answer": 2,
+      "explanation": "Structure: \"spend (time) on something\"."
+    },
+    {
+      "id": "u2_q18",
+      "type": "mcq",
+      "question": "Parents often find it challenging to ______ to the rapid changes in technology that their children have grown up with.",
+      "options": [
+        "influence",
+        "collect",
+        "adapt",
+        "explain"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"adapt to\" (adjust to new conditions or changes)."
+    },
+    {
+      "id": "u2_q19",
+      "type": "mcq",
+      "question": "I think you ______ try to listen to your teenager's concerns to understand them better.",
+      "options": [
+        "should",
+        "have to",
+        "must",
+        "can"
+      ],
+      "answer": 0,
+      "explanation": "\"I think you should...\" is used to give advice or a recommendation."
+    },
+    {
+      "id": "u2_q20",
+      "type": "mcq",
+      "question": "The ______ gap is a prominent issue in modern Vietnamese society, where the differences between generations become increasingly evident.",
+      "options": [
+        "digital",
+        "knowledge",
+        "generation",
+        "skill"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"the generation gap\"."
+    },
+    {
+      "id": "u2_q21",
+      "type": "mcq",
+      "question": "Young people today tend to be more liberal in their career ______, lifestyles, and personal beliefs.",
+      "options": [
+        "choices",
+        "routines",
+        "traditions",
+        "duties"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"career choices\"."
+    },
+    {
+      "id": "u2_q22",
+      "type": "mcq",
+      "question": "Older generations often place great ______ on family, stable jobs, and respect for elders.",
+      "options": [
+        "impact",
+        "importance",
+        "influence",
+        "weight"
+      ],
+      "answer": 1,
+      "explanation": "Collocation: \"place great importance on\"."
+    },
+    {
+      "id": "u2_q23",
+      "type": "mcq",
+      "question": "The rapid development of technology has ______ to differing perspectives on life between parents and their children.",
+      "options": [
+        "led",
+        "caused",
+        "resulted",
+        "made"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"lead to\" (past participle: \"led to\")."
+    },
+    {
+      "id": "u2_q24",
+      "type": "mcq",
+      "question": "Cooperation and sharing between generations will help families become more ______.",
+      "options": [
+        "divisive",
+        "independent",
+        "cohesive",
+        "stressful"
+      ],
+      "answer": 2,
+      "explanation": "\"cohesive\" means united and working well together."
+    },
+    {
+      "id": "u2_q25",
+      "type": "mcq",
+      "question": "By ______ the generation gap, we can create a more harmonious family environment.",
+      "options": [
+        "bridging",
+        "expanding",
+        "widening",
+        "ignoring"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"bridge the generation gap\" (reduce the differences between generations)."
+    },
+    {
+      "id": "u2_q26",
+      "type": "mcq",
+      "question": "Parents should make an effort ______ their children's viewpoints.",
+      "options": [
+        "understand",
+        "to understand",
+        "understanding",
+        "understood"
+      ],
+      "answer": 1,
+      "explanation": "Structure: \"make an effort to do something\" → \"to understand\"."
+    },
+    {
+      "id": "u2_q27",
+      "type": "arrangement",
+      "question": "Arrange the sentences to make a logical paragraph.",
+      "sentences": [
+        "a. This generational gap often leads to misunderstandings and conflicts between parents and their children.",
+        "b. In today's fast-paced world, parents and children frequently struggle to see eye to eye on various issues.",
+        "c. However, with open communication and mutual respect, these differences can be bridged.",
+        "d. The difference in experiences and perspectives between generations is a natural phenomenon.",
+        "e. It is important for both parents and children to make an effort to understand each other's viewpoints."
+      ],
+      "options": [
+        "b - a - d - e - c",
+        "b - d - a - e - c",
+        "d - b - a - c - e",
+        "d - a - b - c - e"
+      ],
+      "answer": 2,
+      "explanation": "General statement (d) → current situation (b) → consequence (a) → contrast/solution However (c) → concluding advice (e)."
+    }
+  ]
+}
