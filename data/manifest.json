@@ -1,6 +1,7 @@
 {
   "appTitle": "Ôn Tập Tiếng Anh Lớp 11 - HK1",
   "subtitle": "Luyện tập theo Unit, trộn đề tổng hợp và ôn lại câu sai",
+  "version": "1.1.0",
   "units": [
     {
       "id": "unit1",
@@ -8,6 +9,13 @@
       "description": "Phát âm, trọng âm, từ vựng/ngữ pháp và sắp xếp câu.",
       "sourceType": "json",
       "sourceUrl": "./data/unit1.json"
+    },
+    {
+      "id": "unit2",
+      "title": "Unit 2: The Generation Gap",
+      "description": "Phát âm, trọng âm, từ vựng khoảng cách thế hệ, động từ khuyết thiếu (must/have to/should) và sắp xếp đoạn văn.",
+      "sourceType": "json",
+      "sourceUrl": "./data/unit2.json"
     },
     {
       "id": "unit3",
