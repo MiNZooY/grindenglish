@@ -102,26 +102,32 @@
       </div>
 
       <div class="quiz-layout">
-        <div class="card question-card">
-          <div class="question-top">
-            <span id="questionTypeTag" class="type-tag">Trắc nghiệm</span>
-            <span id="questionUnitTag" class="unit-tag"></span>
-          </div>
-          <div id="questionText" class="question-text"></div>
-          <div id="sentencesBox" class="sentences-box hidden"></div>
-          <div id="optionsList" class="options-list"></div>
+        <div class="quiz-main">
+          <!-- Dùng cho chế độ Thi thử (1 câu/lần) -->
+          <div id="singleQuestionCard" class="card question-card">
+            <div class="question-top">
+              <span id="questionTypeTag" class="type-tag">Trắc nghiệm</span>
+              <span id="questionUnitTag" class="unit-tag"></span>
+            </div>
+            <div id="questionText" class="question-text"></div>
+            <div id="sentencesBox" class="sentences-box hidden"></div>
+            <div id="optionsList" class="options-list"></div>
 
-          <div id="explanationBox" class="explanation-box hidden">
-            <strong>Giải thích:</strong> <span id="explanationText"></span>
-          </div>
+            <div id="explanationBox" class="explanation-box hidden">
+              <strong>Giải thích:</strong> <span id="explanationText"></span>
+            </div>
 
-          <div class="question-nav-buttons">
-            <button id="btnPrev" class="btn btn-secondary" type="button">← Câu trước</button>
-            <div class="nav-right">
-              <button id="btnNext" class="btn btn-primary" type="button">Câu tiếp →</button>
-              <button id="btnSubmitQuiz" class="btn btn-success hidden" type="button">Nộp bài</button>
+            <div class="question-nav-buttons">
+              <button id="btnPrev" class="btn btn-secondary" type="button">← Câu trước</button>
+              <div class="nav-right">
+                <button id="btnNext" class="btn btn-primary" type="button">Câu tiếp →</button>
+                <button id="btnSubmitQuiz" class="btn btn-success hidden" type="button">Nộp bài</button>
+              </div>
             </div>
           </div>
+
+          <!-- Dùng cho chế độ Luyện tập (hiện toàn bộ câu hỏi của Unit) -->
+          <div id="allQuestionsList" class="all-questions-list hidden"></div>
         </div>
 
         <aside class="card navigator-card">
