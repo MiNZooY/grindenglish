@@ -5,82 +5,340 @@
     {
       "id": "u3_q1",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["sm<u>a</u>rt", "c<u>a</u>rd", "p<u>a</u>rk", "tr<u>a</u>ffic"],
-      "answer": 3,
-      "explanation": "\"a\" trong \"traffic\" phát âm là /æ/, các từ còn lại (smart, card, park) phát âm là /ɑː/."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "n<u>a</u>tive",
+        "h<u>a</u>bit",
+        "b<u>a</u>lance",
+        "p<u>a</u>nel"
+      ],
+      "answer": 0,
+      "explanation": "\"a\" in \"native\" (/ˈneɪtɪv/) is pronounced /eɪ/, while in the other three words it is pronounced /æ/."
     },
     {
       "id": "u3_q2",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["c<u>i</u>ty", "gr<u>i</u>d", "w<u>i</u>reless", "br<u>i</u>dge"],
-      "answer": 2,
-      "explanation": "\"i\" trong \"wireless\" phát âm là /aɪ/, các từ còn lại phát âm là /ɪ/."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "pr<u>i</u>vacy",
+        "l<u>i</u>mit",
+        "dev<u>i</u>ce",
+        "d<u>i</u>versity"
+      ],
+      "answer": 1,
+      "explanation": "\"i\" in \"limit\" (/ˈlɪmɪt/) is pronounced /ɪ/, while in the other three words it is pronounced /aɪ/."
     },
     {
       "id": "u3_q3",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["skyline", "rooftop", "garden", "control"],
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "sensor",
+        "urban",
+        "dweller",
+        "advice"
+      ],
       "answer": 3,
-      "explanation": "\"control\" (/kənˈtrəʊl/) nhấn âm 2; các từ còn lại nhấn âm 1."
+      "explanation": "\"advice\" (/ədˈvaɪs/) is stressed on the 2nd syllable; the others are stressed on the 1st syllable."
     },
     {
       "id": "u3_q4",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["resident", "architect", "efficient", "vehicle"],
-      "answer": 2,
-      "explanation": "\"efficient\" (/ɪˈfɪʃnt/) nhấn âm 2; các từ còn lại nhấn âm 1."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "sustainable",
+        "infrastructure",
+        "economy",
+        "pedestrian"
+      ],
+      "answer": 1,
+      "explanation": "\"infrastructure\" (/ˈɪnfrəstrʌktʃə/) is stressed on the 1st syllable; the others are stressed on the 2nd syllable."
     },
     {
       "id": "u3_q5",
       "type": "mcq",
-      "question": "The new pedestrian boulevard looks very ______ with solar-powered street lamps.",
-      "options": ["attractively", "attractive", "attraction", "attract"],
-      "answer": 1,
-      "explanation": "Sau động từ nối (linking verb) \"look\" dùng tính từ: \"attractive\"."
+      "question": "As cities become smarter, city ______ will enjoy improved public services and greater connectivity.",
+      "options": [
+        "neighbours",
+        "individuals",
+        "suburbs",
+        "dwellers"
+      ],
+      "answer": 3,
+      "explanation": "Collocation: \"city dwellers\" (people who live in a city)."
     },
     {
       "id": "u3_q6",
       "type": "mcq",
-      "question": "I ______ that investing in public metro lines will significantly reduce air pollution.",
-      "options": ["am believing", "believe", "was believing", "believing"],
-      "answer": 1,
-      "explanation": "\"believe\" là động từ chỉ trạng thái (stative verb), không chia ở thì tiếp diễn."
+      "question": "Now, the room ______ pleasant thanks to the fragrant flowers.",
+      "options": [
+        "is smelling",
+        "was smelling",
+        "has smelled",
+        "smells"
+      ],
+      "answer": 3,
+      "explanation": "\"smell\" as a linking/stative verb (having a scent) is not used in continuous tenses → \"smells\"."
     },
     {
       "id": "u3_q7",
       "type": "mcq",
-      "question": "Modern rooftop gardens help cool down high-rise buildings and provide extra green ______ for residents.",
-      "options": ["spaces", "traffic", "sensors", "fares"],
-      "answer": 0,
-      "explanation": "Cụm từ \"green spaces\" = không gian xanh."
+      "question": "Automated systems will help businesses ______ more efficiently, saving time and resources.",
+      "options": [
+        "provide",
+        "operate",
+        "predict",
+        "include"
+      ],
+      "answer": 1,
+      "explanation": "\"operate\" means to function or run (a business)."
     },
     {
       "id": "u3_q8",
       "type": "mcq",
-      "question": "Smart street sensors can automatically adjust lighting levels to save ______.",
-      "options": ["privacy", "electricity", "population", "congestion"],
-      "answer": 1,
-      "explanation": "\"save electricity\" = tiết kiệm điện năng."
+      "question": "Access to green spaces is essential for maintaining a high ______ of life in urban areas.",
+      "options": [
+        "quality",
+        "traffic",
+        "variety",
+        "device"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"quality of life\"."
     },
     {
       "id": "u3_q9",
       "type": "mcq",
-      "question": "This freshly brewed coffee ______ wonderful; it instantly wakes me up.",
-      "options": ["is smelling", "smells", "smelled", "has been smelling"],
+      "question": "A strong ______ of community is essential for creating a supportive environment in the city.",
+      "options": [
+        "attraction",
+        "sense",
+        "key",
+        "privacy"
+      ],
       "answer": 1,
-      "explanation": "\"smell\" khi mô tả mùi hương (động từ nối) không chia tiếp diễn → \"smells\"."
+      "explanation": "Collocation: \"sense of community\"."
     },
     {
       "id": "u3_q10",
       "type": "mcq",
-      "question": "Reliable digital ______ allows citizens to pay utility bills and book medical appointments online.",
-      "options": ["infrastructure", "skyscraper", "suburb", "pedestrian"],
+      "question": "In the future, advanced technology will help residents ______ with the effects of climate change.",
+      "options": [
+        "cope",
+        "pay",
+        "make",
+        "take"
+      ],
       "answer": 0,
-      "explanation": "\"digital infrastructure\" = hạ tầng số."
+      "explanation": "Phrasal verb: \"cope with\" (deal effectively with something difficult)."
+    },
+    {
+      "id": "u3_q11",
+      "type": "mcq",
+      "question": "The design of future cities will encourage people to ______ more with their environment through green spaces.",
+      "options": [
+        "promote",
+        "explain",
+        "control",
+        "interact"
+      ],
+      "answer": 3,
+      "explanation": "\"interact with\" means to communicate or engage with."
+    },
+    {
+      "id": "u3_q12",
+      "type": "mcq",
+      "question": "Innovations in technology and infrastructure are essential to creating more ______ cities for the growing population.",
+      "options": [
+        "definite",
+        "livable",
+        "interactive",
+        "affordable"
+      ],
+      "answer": 1,
+      "explanation": "\"livable cities\" means cities that are pleasant and suitable to live in."
+    },
+    {
+      "id": "u3_q13",
+      "type": "mcq",
+      "question": "Urban planning decisions today will have a lasting impact ______ the sustainability of cities in the future.",
+      "options": [
+        "for",
+        "of",
+        "on",
+        "with"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"have an impact on\"."
+    },
+    {
+      "id": "u3_q14",
+      "type": "mcq",
+      "question": "Right now, I ______ spending time at the park, enjoying the fresh air.",
+      "options": [
+        "am loving",
+        "love",
+        "will love",
+        "loves"
+      ],
+      "answer": 1,
+      "explanation": "\"love\" is a stative verb and is standardly used in the Present Simple rather than continuous → \"love\"."
+    },
+    {
+      "id": "u3_q15",
+      "type": "mcq",
+      "question": "The new app is a great solution ______ finding parking in the city.",
+      "options": [
+        "for",
+        "to",
+        "of",
+        "in"
+      ],
+      "answer": 1,
+      "explanation": "Standard preposition: \"solution to (doing) something\"."
+    },
+    {
+      "id": "u3_q16",
+      "type": "mcq",
+      "question": "Using the card ______, you can pay for the tram quickly by your credit card.",
+      "options": [
+        "machine",
+        "tool",
+        "reader",
+        "scanning"
+      ],
+      "answer": 2,
+      "explanation": "Compound noun: \"card reader\"."
+    },
+    {
+      "id": "u3_q17",
+      "type": "mcq",
+      "question": "A ______ is an area within a city where vehicles are prohibited, allowing only foot traffic.",
+      "options": [
+        "pedestrian zone",
+        "smart grid",
+        "living space",
+        "parking lot"
+      ],
+      "answer": 0,
+      "explanation": "\"pedestrian zone\" is a vehicle-free area for people walking."
+    },
+    {
+      "id": "u3_q18",
+      "type": "mcq",
+      "question": "In a survey about urban experience, people report that they often ______ safer in a smart city.",
+      "options": [
+        "feel",
+        "are feeling",
+        "are not feeling",
+        "don't feel"
+      ],
+      "answer": 0,
+      "explanation": "Adverb of frequency \"often\" + linking verb \"feel\" + positive context → \"feel\"."
+    },
+    {
+      "id": "u3_q19",
+      "type": "mcq",
+      "question": "The modern skyscraper looks ______ with a beautiful lighting system, especially at night.",
+      "options": [
+        "terribly",
+        "terrific",
+        "terrifically",
+        "terrible"
+      ],
+      "answer": 1,
+      "explanation": "Linking verb \"look\" takes an adjective; positive context → \"terrific\"."
+    },
+    {
+      "id": "u3_q20",
+      "type": "mcq",
+      "question": "The concept of the smart city gained relevant success in the last years and it ______ as the model for the city of the future.",
+      "options": [
+        "is usually mentioned",
+        "is mentioned usually",
+        "usually mentioned",
+        "usually is mentioned"
+      ],
+      "answer": 0,
+      "explanation": "Present Simple passive with adverb of frequency after \"to be\": \"is usually mentioned\"."
+    },
+    {
+      "id": "u3_q21",
+      "type": "mcq",
+      "question": "At the base of the smart city, there is the so-called smart grid, which is an intelligent network that ______ efficient management.",
+      "options": [
+        "provide",
+        "provides",
+        "provided",
+        "is providing"
+      ],
+      "answer": 1,
+      "explanation": "\"that\" refers to singular \"an intelligent network\" (general fact) → \"provides\"."
+    },
+    {
+      "id": "u3_q22",
+      "type": "mcq",
+      "question": "Transportation can be made more efficient with connected traffic management systems, ______ include shared vehicles.",
+      "options": [
+        "many of which",
+        "much of which",
+        "each of which",
+        "some of which"
+      ],
+      "answer": 0,
+      "explanation": "\"systems\" is plural countable + plural verb \"include\" → \"many of which\"."
+    },
+    {
+      "id": "u3_q23",
+      "type": "mcq",
+      "question": "______ such as streets, bridges, and buildings can be made safer and cheaper to maintain.",
+      "options": [
+        "Transformation",
+        "Infrastructure",
+        "Individual",
+        "Access"
+      ],
+      "answer": 1,
+      "explanation": "\"Infrastructure\" includes streets, bridges, and public buildings."
+    },
+    {
+      "id": "u3_q24",
+      "type": "mcq",
+      "question": "With sensors installed throughout the structure, ______ use AI data analysis, maintenance issues can be predicted.",
+      "options": [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      "answer": 3,
+      "explanation": "Non-defining relative pronoun referring to things (\"sensors\") as subject → \"which\"."
+    },
+    {
+      "id": "u3_q25",
+      "type": "mcq",
+      "question": "Smart cities improve the usage of resources such as electricity or water by ______ their demand.",
+      "options": [
+        "predict",
+        "to predict",
+        "predicting",
+        "predicted"
+      ],
+      "answer": 2,
+      "explanation": "Preposition \"by\" is followed by V-ing → \"predicting\"."
+    },
+    {
+      "id": "u3_q26",
+      "type": "mcq",
+      "question": "The city's goal is to become even smarter in the future by continuing to ______ and use new technologies.",
+      "options": [
+        "develop",
+        "developing",
+        "developed",
+        "develops"
+      ],
+      "answer": 0,
+      "explanation": "\"continue to + V-inf\" (parallel with \"and use\") → \"develop\"."
     }
   ]
 }
