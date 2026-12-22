@@ -5,82 +5,327 @@
     {
       "id": "u4_q1",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["<u>c</u>ulture", "<u>c</u>ountry", "<u>c</u>ommunity", "<u>c</u>enter"],
-      "answer": 3,
-      "explanation": "\"c\" trong \"center\" phát âm là /s/, các từ còn lại phát âm là /k/."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "<u>c</u>elebrate",
+        "<u>c</u>ommunity",
+        "<u>c</u>onflict",
+        "<u>c</u>ultural"
+      ],
+      "answer": 0,
+      "explanation": "\"c\" in \"celebrate\" is pronounced /s/, while in the other three words it is pronounced /k/."
     },
     {
       "id": "u4_q2",
       "type": "pronunciation",
-      "question": "Choose the word whose underlined part differs from the other three in pronunciation.",
-      "options": ["r<u>e</u>gion", "l<u>e</u>ader", "p<u>e</u>ace", "m<u>e</u>mber"],
-      "answer": 3,
-      "explanation": "\"e\" trong \"member\" phát âm là /e/, các từ còn lại phát âm là /iː/."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word whose underlined part differs from the other three in pronunciation in the following question.",
+      "options": [
+        "<u>h</u>onour",
+        "<u>h</u>our",
+        "<u>h</u>oney",
+        "<u>h</u>onest"
+      ],
+      "answer": 2,
+      "explanation": "\"h\" in \"honey\" is pronounced /h/, while in \"honour\", \"hour\", and \"honest\" it is silent."
     },
     {
       "id": "u4_q3",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["promote", "support", "respect", "region"],
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "exchange",
+        "discuss",
+        "prepare",
+        "value"
+      ],
       "answer": 3,
-      "explanation": "\"region\" (/ˈriːdʒən/) nhấn âm 1; các từ còn lại nhấn âm 2."
+      "explanation": "\"value\" (/ˈvæljuː/) is stressed on the 1st syllable; the others are stressed on the 2nd syllable."
     },
     {
       "id": "u4_q4",
       "type": "stress",
-      "question": "Choose the word that differs from the other three in the position of primary stress.",
-      "options": ["volunteer", "cultural", "regional", "national"],
-      "answer": 0,
-      "explanation": "\"volunteer\" (/ˌvɒlənˈtɪə/) nhấn âm 3; các từ còn lại nhấn âm 1."
+      "question": "Mark the letter A, B, C, or D on your answer sheet to indicate the word that differs from the other three in the position of primary STRESS in the following question.",
+      "options": [
+        "represent",
+        "decorate",
+        "introduce",
+        "understand"
+      ],
+      "answer": 1,
+      "explanation": "\"decorate\" (/ˈdekəreɪt/) is stressed on the 1st syllable; the others are stressed on the 3rd syllable."
     },
     {
       "id": "u4_q5",
       "type": "mcq",
-      "question": "______ in international youth forums helps students build confidence and leadership skills.",
-      "options": ["Participate", "Participating", "Participated", "Participates"],
-      "answer": 1,
-      "explanation": "Danh động từ (Gerund / V-ing) đóng vai trò làm chủ ngữ: \"Participating\"."
+      "question": "Through ______, Vietnamese students learn about the history of other ASEAN nations.",
+      "options": [
+        "current issue",
+        "leadership skill",
+        "work experience",
+        "cultural exchange"
+      ],
+      "answer": 3,
+      "explanation": "\"cultural exchange\" = sharing traditions and history between cultures."
     },
     {
       "id": "u4_q6",
       "type": "mcq",
-      "question": "She really enjoys ______ traditional dishes from different Southeast Asian countries.",
-      "options": ["try", "to try", "trying", "tried"],
-      "answer": 2,
-      "explanation": "Cấu trúc \"enjoy + V-ing\" → \"trying\"."
+      "question": "Media campaigns in Vietnam are designed to ______ awareness of ASEAN's role in promoting regional stability.",
+      "options": [
+        "put",
+        "take",
+        "make",
+        "raise"
+      ],
+      "answer": 3,
+      "explanation": "Collocation: \"raise awareness of\"."
     },
     {
       "id": "u4_q7",
       "type": "mcq",
-      "question": "Our student club is looking forward to ______ guests from Thailand and Singapore next week.",
-      "options": ["welcome", "welcoming", "welcomed", "welcomes"],
+      "question": "To be a ______ participant in ASEAN cultural exchanges, you need to speak English well.",
+      "options": [
+        "organised",
+        "qualified",
+        "detailed",
+        "covered"
+      ],
       "answer": 1,
-      "explanation": "Cấu trúc \"look forward to + V-ing\" (mong đợi làm gì) → \"welcoming\"."
+      "explanation": "\"qualified\" means having the necessary skills or requirements."
     },
     {
       "id": "u4_q8",
       "type": "mcq",
-      "question": "The annual festival aims to foster mutual understanding and cultural ______ among ASEAN nations.",
-      "options": ["exchange", "issue", "barrier", "conflict"],
-      "answer": 0,
-      "explanation": "Cụm từ \"cultural exchange\" = giao lưu văn hóa."
+      "question": "Businesses in Vietnam look ______ partners in other ASEAN countries to expand their markets.",
+      "options": [
+        "after",
+        "up",
+        "for",
+        "with"
+      ],
+      "answer": 2,
+      "explanation": "\"look for\" means to search for."
     },
     {
       "id": "u4_q9",
       "type": "mcq",
-      "question": "Youth volunteers play a vital ______ in organizing community education campaigns.",
-      "options": ["task", "role", "work", "job"],
+      "question": "______ around ASEAN countries is a great way to learn about different cultures.",
+      "options": [
+        "Travel",
+        "Travelling",
+        "To Travelling",
+        "Travels"
+      ],
       "answer": 1,
-      "explanation": "Cụm cố định \"play a vital role in\" = đóng vai trò quan trọng trong việc gì."
+      "explanation": "A gerund (V-ing) functions as the subject of the sentence: \"Travelling\"."
     },
     {
       "id": "u4_q10",
       "type": "mcq",
-      "question": "All member states have agreed to contribute ______ the region's sustainable development goals.",
-      "options": ["on", "with", "to", "at"],
+      "question": "ASEAN countries collaborate to address ______ issues such as natural disasters and economic development.",
+      "options": [
+        "individual",
+        "current",
+        "minor",
+        "mental"
+      ],
+      "answer": 1,
+      "explanation": "Collocation: \"current issues\"."
+    },
+    {
+      "id": "u4_q11",
+      "type": "mcq",
+      "question": "The cultural exchange program between Vietnam and other ASEAN countries provided an ______ experience for participants.",
+      "options": [
+        "well-prepared",
+        "eye-opening",
+        "expected",
+        "organized"
+      ],
+      "answer": 1,
+      "explanation": "\"an eye-opening experience\" (fits both meaning and the article \"an\")."
+    },
+    {
+      "id": "u4_q12",
+      "type": "mcq",
+      "question": "Vietnam has been actively involved in finding ______ to regional issues.",
+      "options": [
+        "solve",
+        "solvable",
+        "solution",
+        "solutions"
+      ],
+      "answer": 3,
+      "explanation": "Plural noun without an article: \"finding solutions to\"."
+    },
+    {
+      "id": "u4_q13",
+      "type": "mcq",
+      "question": "Vietnam's efforts in environmental protection contribute ______ the overall sustainability goals of ASEAN.",
+      "options": [
+        "for",
+        "with",
+        "to",
+        "on"
+      ],
       "answer": 2,
-      "explanation": "Cấu trúc \"contribute to\" = đóng góp vào."
+      "explanation": "Collocation: \"contribute to\"."
+    },
+    {
+      "id": "u4_q14",
+      "type": "mcq",
+      "question": "He apologized for ______ late to the ASEAN committee meeting.",
+      "options": [
+        "be",
+        "being",
+        "is",
+        "to be"
+      ],
+      "answer": 1,
+      "explanation": "Preposition \"for\" is followed by V-ing: \"apologized for being late\"."
+    },
+    {
+      "id": "u4_q15",
+      "type": "mcq",
+      "question": "By participating in ASEAN activities, Vietnam hopes to strengthen ______ with its neighbors.",
+      "options": [
+        "contributions",
+        "goals",
+        "relations",
+        "leaderships"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"strengthen relations with\"."
+    },
+    {
+      "id": "u4_q16",
+      "type": "mcq",
+      "question": "Students in Vietnam prepare ______ ASEAN exchange programs to learn about different cultures.",
+      "options": [
+        "on",
+        "with",
+        "for",
+        "of"
+      ],
+      "answer": 2,
+      "explanation": "Collocation: \"prepare for\"."
+    },
+    {
+      "id": "u4_q17",
+      "type": "mcq",
+      "question": "The ambassador will ______ Vietnam in ASEAN discussions on trade.",
+      "options": [
+        "represent",
+        "follow",
+        "discuss",
+        "organise"
+      ],
+      "answer": 0,
+      "explanation": "\"represent\" means to act or speak officially on behalf of a country."
+    },
+    {
+      "id": "u4_q18",
+      "type": "mcq",
+      "question": "______ in the ASEAN business forum explored new opportunities for trade and investment.",
+      "options": [
+        "Participate",
+        "Participation",
+        "Participated",
+        "Participants"
+      ],
+      "answer": 3,
+      "explanation": "A plural noun referring to people is needed as the subject of \"explored\": \"Participants\"."
+    },
+    {
+      "id": "u4_q19",
+      "type": "mcq",
+      "question": "The aim of the program is ______ youth engagement in ASEAN community activities.",
+      "options": [
+        "encourages",
+        "to encouraging",
+        "encouraged",
+        "encouraging"
+      ],
+      "answer": 3,
+      "explanation": "Gerund (V-ing) as subject complement: \"The aim ... is encouraging ...\"."
+    },
+    {
+      "id": "u4_q20",
+      "type": "mcq",
+      "question": "The ASEAN Youth Leadership Summit 2024 is designed to empower and inspire the ______ generation of leaders across Southeast Asia.",
+      "options": [
+        "next",
+        "previous",
+        "past",
+        "old"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"the next generation\"."
+    },
+    {
+      "id": "u4_q21",
+      "type": "mcq",
+      "question": "Vietnam has played a ______ role in fostering regional integration and cooperation.",
+      "options": [
+        "pivotal",
+        "minor",
+        "unimportant",
+        "trivial"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"play a pivotal role\" (a crucial/central role)."
+    },
+    {
+      "id": "u4_q22",
+      "type": "mcq",
+      "question": "This partnership has allowed Vietnam to collaborate ______ key issues such as trade, security, and cultural exchange.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"collaborate on (issues/projects)\"."
+    },
+    {
+      "id": "u4_q23",
+      "type": "mcq",
+      "question": "______ its active participation in ASEAN's decision-making processes, Vietnam has effectively aligned its national priorities with regional interests.",
+      "options": [
+        "Through",
+        "By",
+        "With",
+        "On"
+      ],
+      "answer": 0,
+      "explanation": "\"Through + noun phrase\" means by means of."
+    },
+    {
+      "id": "u4_q24",
+      "type": "mcq",
+      "question": "Many participants have gone on to become influential leaders and social ______ in their communities after the program.",
+      "options": [
+        "activists",
+        "actions",
+        "actors",
+        "activities"
+      ],
+      "answer": 0,
+      "explanation": "\"social activists\" (parallel with \"influential leaders\")."
+    },
+    {
+      "id": "u4_q25",
+      "type": "mcq",
+      "question": "The Ship for Southeast Asian and Japanese Youth Program offers young people the opportunity to ______ on a 50-day voyage across the seas.",
+      "options": [
+        "embark",
+        "make",
+        "do",
+        "take"
+      ],
+      "answer": 0,
+      "explanation": "Collocation: \"embark on a voyage\"."
     }
   ]
 }
